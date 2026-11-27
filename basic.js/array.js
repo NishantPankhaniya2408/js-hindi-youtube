@@ -26,4 +26,5 @@ let furits = ["apple", "banana", "mango", "grapes"];
 // });
 
 // console.log(newFruits);
-// console.log(furits); // original array is not changed
+// console.log(furits); // original array is not changed 
+htyegb
